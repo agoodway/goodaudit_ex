@@ -291,6 +291,13 @@
                   "x-struct": null,
                   "x-validate": null
                 },
+                "source_ip": {
+                  "description": "Originating client IP address captured for the audit event",
+                  "nullable": true,
+                  "type": "string",
+                  "x-struct": null,
+                  "x-validate": null
+                },
                 "timestamp": {
                   "format": "date-time",
                   "type": "string",
@@ -299,6 +306,13 @@
                 },
                 "updated_at": {
                   "format": "date-time",
+                  "type": "string",
+                  "x-struct": null,
+                  "x-validate": null
+                },
+                "user_agent": {
+                  "description": "Originating client user agent string captured for the audit event",
+                  "nullable": true,
                   "type": "string",
                   "x-struct": null,
                   "x-validate": null
@@ -419,8 +433,22 @@
             "x-struct": null,
             "x-validate": null
           },
+          "source_ip": {
+            "description": "Originating client IP address captured for the audit event",
+            "nullable": true,
+            "type": "string",
+            "x-struct": null,
+            "x-validate": null
+          },
           "timestamp": {
             "format": "date-time",
+            "nullable": true,
+            "type": "string",
+            "x-struct": null,
+            "x-validate": null
+          },
+          "user_agent": {
+            "description": "Originating client user agent string captured for the audit event",
             "nullable": true,
             "type": "string",
             "x-struct": null,
@@ -536,6 +564,13 @@
                 "x-struct": null,
                 "x-validate": null
               },
+              "source_ip": {
+                "description": "Originating client IP address captured for the audit event",
+                "nullable": true,
+                "type": "string",
+                "x-struct": null,
+                "x-validate": null
+              },
               "timestamp": {
                 "format": "date-time",
                 "type": "string",
@@ -544,6 +579,13 @@
               },
               "updated_at": {
                 "format": "date-time",
+                "type": "string",
+                "x-struct": null,
+                "x-validate": null
+              },
+              "user_agent": {
+                "description": "Originating client user agent string captured for the audit event",
+                "nullable": true,
                 "type": "string",
                 "x-struct": null,
                 "x-validate": null

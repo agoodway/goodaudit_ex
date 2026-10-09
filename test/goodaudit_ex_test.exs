@@ -22,6 +22,14 @@ defmodule GoodauditExTest do
     end
   end
 
+  describe "AuditLogRequest schema" do
+    test "exposes captured network fields" do
+      keys = Schemas.AuditLogRequest.__struct__() |> Map.keys()
+      assert :source_ip in keys
+      assert :user_agent in keys
+    end
+  end
+
   describe "AuditLogResponse schema" do
     test "from_map/1 converts a map to struct" do
       map = %{
