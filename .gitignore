@@ -22,3 +22,5 @@ erl_crash.dump
 # Ignore package tarball (built via "mix hex.build").
 goodaudit_ex-*.tar
 
+# Dialyzer PLT cache, which holds machine-specific paths.
+/priv/plts/
