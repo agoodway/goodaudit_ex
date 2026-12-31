@@ -16,7 +16,7 @@ defmodule GoodauditEx.Schemas do
   for {schema_name, schema_def} <- @openapi_spec["components"]["schemas"] do
     mod_name = Module.concat(__MODULE__, schema_name)
     props = schema_def["properties"] || %{}
-    desc = schema_def["description"] || ""
+    moduledoc = GoodauditEx.SchemaDocs.moduledoc(schema_def)
 
     field_names = props |> Map.keys() |> Enum.sort() |> Enum.map(&String.to_atom/1)
 
@@ -55,7 +55,7 @@ defmodule GoodauditEx.Schemas do
     Module.create(
       mod_name,
       quote do
-        @moduledoc unquote(desc)
+        @moduledoc unquote(moduledoc)
 
         defstruct unquote(field_names)
 
